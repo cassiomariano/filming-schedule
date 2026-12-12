@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-12",
+ "jobsWorked": 36,
+ "paymentAlerts": [],
+ "notWorked": [],
+ "noPayment": [
+  {
+   "id": "e0f0adf168b61f21a976a",
+   "last": "2026-10-13"
+  },
+  {
+   "id": "s018",
+   "last": "2026-09-29"
+  },
+  {
+   "id": "s032",
+   "last": "2026-10-16"
+  },
+  {
+   "id": "s169",
+   "last": "2025-07-22"
+  },
+  {
+   "id": "s216",
+   "last": "2026-10-20"
+  }
+ ],
+ "counts": {
+  "paymentAlerts": 0,
+  "notWorked": 0,
+  "noPayment": 5
+ }
+}
